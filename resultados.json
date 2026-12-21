@@ -1,0 +1,22 @@
+{
+  "n_particulas": 2628,
+  "dx_m": 0.011,
+  "h0_m": 0.8,
+  "velocidad_frente_ms": 2.1459749821693643,
+  "velocidad_onda_sqrt_gh_ms": 2.8014282071829006,
+  "velocidad_ritter_2sqrt_gh_ms": 5.602856414365801,
+  "error_frente_pct": 23.397109493398588,
+  "error_frente_ritter_pct": 61.698554746699294,
+  "ventana_ajuste_m": [
+    0.45,
+    0.75
+  ],
+  "instante_impacto_s": 0.2835000000000002,
+  "altura_salpicadura_m": 1.6766031980514526,
+  "instante_salpicadura_s": 0.8549999999999963,
+  "salpicadura_sobre_h0_m": 0.8766031980514526,
+  "variacion_densidad_media_pct": 2.199573040008545,
+  "variacion_densidad_p90_pct": 1.1045777797698975,
+  "frente_final_m": 0.9439783334732056,
+  "t_total_s": 2.596500000000006
+}

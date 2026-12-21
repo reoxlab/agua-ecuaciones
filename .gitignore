@@ -1,0 +1,10 @@
+__pycache__/
+.pytest_cache/
+graphify-out/
+BRIEF.md
+codex.log
+agy.log
+run-agy.sh
+*.log
+snapshots.npz
+musica-45s.wav
