@@ -5,7 +5,7 @@ en pantalla y música. Una columna de agua cae en un tanque, el frente
 corre por el suelo, choca con la pared y el chorro sube hasta más del
 doble de la altura inicial. Sin una gota real: solo ecuaciones.
 
-**Simulado con Python/Numba.** Música generada con ACE-Step 1.5 (MIT),
+**Simulado con Python/Numba.** Música instrumental generada localmente,
 instrumental, normalizada a −14 LUFS.
 
 ## El modelo
@@ -50,8 +50,7 @@ python3 render.py    # renderiza el mp4, la portada (t=30 s) y mosaico.png
 python3 -m pytest tests/ -q
 ```
 
-Requiere Python con NumPy, Numba y Pillow, y ffmpeg. La música se lee
-de la instalación local de ACE-Step 1.5 en Magi (ruta en `render.py`).
+Requiere Python con NumPy, Numba y Pillow, y ffmpeg.
 
 ## Archivos
 
